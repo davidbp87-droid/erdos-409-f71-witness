@@ -23,7 +23,7 @@ only that subtree; larger F elsewhere is not excluded.
 Package (code, full level lists, step-by-step factorisation
 certificate for the F=71 witness, independent verifier, brute-force
 cross-check of the inverse-totient enumeration, negative controls):
-REPO_URL_PLACEHOLDER
+https://github.com/davidbp87-droid/erdos-409-f71-witness (commit ca21971)
 
 Novelty caveat: searches on 2026-12-24 of erdosproblems.com thread
 #409, Erdős Problem a Day, OEIS A039651/A039652/A229487 including
