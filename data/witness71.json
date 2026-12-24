@@ -1,0 +1,621 @@
+{
+ "witness": 6668696999,
+ "F": 71,
+ "terminal_prime": 9500401,
+ "trajectory": [
+  {
+   "n": 6668696999,
+   "factorization": {
+    "1907": 1,
+    "3496957": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 6665198137,
+   "factorization": {
+    "13": 1,
+    "512707549": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 6152490577,
+   "factorization": {
+    "1709": 1,
+    "3600053": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 6148888817,
+   "factorization": {
+    "75503": 1,
+    "81439": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 6148731877,
+   "factorization": {
+    "53": 1,
+    "116013809": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 6032718017,
+   "factorization": {
+    "31": 1,
+    "194603807": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 5838114181,
+   "factorization": {
+    "127": 1,
+    "45969403": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 5792144653,
+   "factorization": {
+    "89": 1,
+    "65080277": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 5727064289,
+   "factorization": {
+    "8123": 1,
+    "705043": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 5726351125,
+   "factorization": {
+    "5": 3,
+    "11": 1,
+    "971": 1,
+    "4289": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 4159360001,
+   "factorization": {
+    "967": 1,
+    "4301303": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 4155057733,
+   "factorization": {
+    "859": 1,
+    "4837087": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 4150219789,
+   "factorization": {
+    "241": 1,
+    "383": 1,
+    "44963": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 4122116161,
+   "factorization": {
+    "5507": 1,
+    "748523": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 4121362133,
+   "factorization": {
+    "7": 1,
+    "43": 1,
+    "13692233": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 3450442465,
+   "factorization": {
+    "5": 1,
+    "19": 1,
+    "1283": 1,
+    "28309": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 2612941633,
+   "factorization": {
+    "17": 1,
+    "73": 1,
+    "2105513": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 2425549825,
+   "factorization": {
+    "5": 2,
+    "97021993": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1940439841,
+   "factorization": {
+    "41": 1,
+    "47327801": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1893112001,
+   "factorization": {
+    "11": 1,
+    "67": 1,
+    "2568673": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1695323521,
+   "factorization": {
+    "17": 1,
+    "99724913": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1595598593,
+   "factorization": {
+    "761": 1,
+    "2096713": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1593501121,
+   "factorization": {
+    "41": 1,
+    "38865881": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1554635201,
+   "factorization": {
+    "7": 2,
+    "43": 1,
+    "737843": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1301553289,
+   "factorization": {
+    "211": 1,
+    "6168499": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1295384581,
+   "factorization": {
+    "17": 1,
+    "76199093": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1219185473,
+   "factorization": {
+    "11": 2,
+    "883": 1,
+    "11411": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1106998201,
+   "factorization": {
+    "29483": 1,
+    "37547": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1106931173,
+   "factorization": {
+    "79": 1,
+    "307": 1,
+    "45641": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1089335521,
+   "factorization": {
+    "2399": 1,
+    "454079": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 1088879045,
+   "factorization": {
+    "5": 1,
+    "217775809": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 871103233,
+   "factorization": {
+    "7": 2,
+    "11": 1,
+    "13": 2,
+    "73": 1,
+    "131": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 613267201,
+   "factorization": {
+    "331": 1,
+    "1852771": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 611414101,
+   "factorization": {
+    "79": 1,
+    "7739419": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 603674605,
+   "factorization": {
+    "5": 1,
+    "61": 1,
+    "1979261": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 475022401,
+   "factorization": {
+    "7": 1,
+    "19": 1,
+    "211": 1,
+    "16927": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 383881681,
+   "factorization": {
+    "19": 1,
+    "20204299": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 363677365,
+   "factorization": {
+    "5": 1,
+    "83": 1,
+    "876331": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 287436241,
+   "factorization": {
+    "8087": 1,
+    "35543": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 287392613,
+   "factorization": {
+    "19": 1,
+    "23": 1,
+    "657649": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 260428609,
+   "factorization": {
+    "7": 1,
+    "23": 1,
+    "1617569": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 213518977,
+   "factorization": {
+    "7": 1,
+    "30502711": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 183016261,
+   "factorization": {
+    "47": 1,
+    "53": 1,
+    "73471": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 175740241,
+   "factorization": {
+    "3929": 1,
+    "44729": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 175691585,
+   "factorization": {
+    "5": 1,
+    "443": 1,
+    "79319": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 140234225,
+   "factorization": {
+    "5": 2,
+    "5609369": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 112187361,
+   "factorization": {
+    "3": 1,
+    "11": 1,
+    "13": 1,
+    "261509": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 62761921,
+   "factorization": {
+    "19": 1,
+    "3303259": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 59458645,
+   "factorization": {
+    "5": 1,
+    "1249": 1,
+    "9521": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 47523841,
+   "factorization": {
+    "1931": 1,
+    "24611": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 47497301,
+   "factorization": {
+    "31": 1,
+    "59": 1,
+    "25969": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 45184321,
+   "factorization": {
+    "7": 2,
+    "13": 1,
+    "89": 1,
+    "797": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 35304193,
+   "factorization": {
+    "139": 1,
+    "253987": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 35050069,
+   "factorization": {
+    "89": 1,
+    "199": 1,
+    "1979": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 34464673,
+   "factorization": {
+    "29": 1,
+    "59": 1,
+    "20143": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 32710609,
+   "factorization": {
+    "19": 1,
+    "677": 1,
+    "2543": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 30931057,
+   "factorization": {
+    "4079": 1,
+    "7583": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 30919397,
+   "factorization": {
+    "563": 1,
+    "54919": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 30863917,
+   "factorization": {
+    "7": 1,
+    "29": 1,
+    "152039": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 25542385,
+   "factorization": {
+    "5": 1,
+    "11": 1,
+    "41": 1,
+    "47": 1,
+    "241": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 17664001,
+   "factorization": {
+    "3793": 1,
+    "4657": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 17655553,
+   "factorization": {
+    "89": 1,
+    "198377": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 17457089,
+   "factorization": {
+    "13": 1,
+    "367": 1,
+    "3659": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 16065937,
+   "factorization": {
+    "23": 1,
+    "547": 1,
+    "1277": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 15327313,
+   "factorization": {
+    "89": 1,
+    "172217": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 15155009,
+   "factorization": {
+    "47": 1,
+    "89": 1,
+    "3623": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 14661857,
+   "factorization": {
+    "7": 1,
+    "2094551": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 12567301,
+   "factorization": {
+    "17": 1,
+    "739253": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 11828033,
+   "factorization": {
+    "7": 1,
+    "1689719": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 10138309,
+   "factorization": {
+    "1609": 1,
+    "6301": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 10130401,
+   "factorization": {
+    "19": 1,
+    "101": 1,
+    "5279": 1
+   },
+   "is_prime": false
+  },
+  {
+   "n": 9500401,
+   "factorization": {
+    "9500401": 1
+   },
+   "is_prime": true
+  }
+ ]
+}

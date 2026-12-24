@@ -1,0 +1,20 @@
+seed=6148888817 F=68 terminal_prime=9500401
+F=68 count=1 min=6148888817 max=6148888817
+F=69 count=10 min=6149146609 max=13013877658
+F=70 count=42 min=6149659793 max=21553599018
+F=71 count=10 min=6668696999 max=20116050798
+F=72 count=0 min=None max=None
+6668696999 71 9500401
+certificate OK: F(6668696999) = 71, terminal 9500401
+levels OK: counts 1/10/42/10/0 for F=68..72, all forward-verified
+ALL CHECKS PASSED
+original accepted
+rejected term+2: transition 4
+rejected F=70 claim: step count
+rejected terminal+2: transition 70
+rejected exponent+1: factorisation of 6668696999
+rejected truncated trajectory: step count
+ALL NEGATIVE CONTROLS REJECTED
+inv_phi matches brute force for all T <= 300
+sympy totient agrees on all level nodes
+RUN_ALL OK
